@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🌐 其他地区 (Other) 01 - xiaohe
+  server: 172.66.44.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: 92bc7ca2-cc42-4894-aea9-a0c3907b2dd6
+  tls: true
+  servername: audit-opt-roommate-trademarks.trycloudflare.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl-92bc7ca2
+    headers:
+      Host: audit-opt-roommate-trademarks.trycloudflare.com
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🌐 其他地区 (Other) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌐 其他地区 (Other) 01 - xiaohe
+rules:
+- MATCH,PROXIES
