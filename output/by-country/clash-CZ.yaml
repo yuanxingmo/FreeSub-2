@@ -5,6 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
+  server: 153.76.190.31
+  port: 2083
+  udp: true
+  type: vless
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  tls: true
+  servername: speedtestmark.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
+  server: 185.137.233.194
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc5e2e3e-758e-4985-b5bd-90d674ea6539
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tJ43ggifa3AgFwcwwuBJQCU7A7bfb95v6eyxUAKyOBc
+    short-id: 8131bdec386de92c
+  servername: vpn.line.sdcsduhsdhfgsdf.ru
+  client-fingerprint: firefox
+- name: 🇨🇿 捷克 (Czech) 03 - xiaohe
   server: 138.124.37.18
   port: 443
   udp: true
@@ -21,11 +47,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
 rules:
 - MATCH,PROXIES
