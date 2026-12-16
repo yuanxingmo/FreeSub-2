@@ -14,15 +14,15 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
-      "server": "103.112.70.144",
+      "server": "187.52.45.179",
       "server_port": 34812,
-      "uuid": "e12d6313-f094-484d-9bb7-7d232cc2eea3",
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
         "server_name": "cz2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
