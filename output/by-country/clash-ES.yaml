@@ -48,7 +48,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇸 西班牙 (Spain) 06 - xiaohe
-  server: 93.177.115.43
+  server: 93.177.115.7
   port: 52014
   udp: true
   type: vless
@@ -61,7 +61,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇪🇸 西班牙 (Spain) 07 - xiaohe
-  server: 93.177.115.7
+  server: 93.177.115.43
   port: 52014
   udp: true
   type: vless
