@@ -5,27 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01 - xiaohe
-  server: 188.191.111.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 02 - xiaohe
   server: 188.191.111.19
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 03 - xiaohe
+- name: 🇧🇪 比利时 (Belgium) 02 - xiaohe
   server: 188.191.111.29
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 04 - xiaohe
+- name: 🇧🇪 比利时 (Belgium) 03 - xiaohe
   server: 82.152.192.6
   port: 11371
   udp: true
@@ -36,8 +29,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 04 - xiaohe
+  server: 188.191.111.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 05 - xiaohe
-  server: 82.152.192.161
+  server: 82.152.192.201
   port: 1270
   udp: true
   type: vmess
@@ -48,7 +52,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 06 - xiaohe
-  server: 82.152.192.21
+  server: 188.191.111.36
   port: 11371
   udp: true
   type: vmess
@@ -59,7 +63,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 07 - xiaohe
-  server: 82.152.192.31
+  server: 82.152.192.38
   port: 1270
   udp: true
   type: vmess
@@ -81,7 +85,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 09 - xiaohe
-  server: 82.152.192.43
+  server: 82.152.192.167
   port: 11371
   udp: true
   type: vmess
@@ -92,18 +96,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 10 - xiaohe
-  server: 188.191.111.36
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 11 - xiaohe
-  server: 188.191.111.18
+  server: 82.152.192.31
   port: 1270
   udp: true
   type: vmess
@@ -113,8 +106,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 11 - xiaohe
+  server: 82.152.192.21
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 12 - xiaohe
-  server: 82.152.192.38
+  server: 82.152.192.118
   port: 1270
   udp: true
   type: vmess
@@ -136,8 +140,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 14 - xiaohe
-  server: 82.152.192.50
-  port: 11371
+  server: 82.152.192.233
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -158,8 +162,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 16 - xiaohe
-  server: 82.152.192.167
-  port: 11371
+  server: 188.191.111.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -182,8 +186,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇧🇪 比利时 (Belgium) 18 - xiaohe
-  server: 188.191.111.8
-  port: 1270
+  server: 82.152.192.50
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -193,7 +197,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 19 - xiaohe
-  server: 82.152.192.118
+  server: 188.191.111.18
   port: 1270
   udp: true
   type: vmess
@@ -204,8 +208,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 20 - xiaohe
-  server: 82.152.192.233
-  port: 1270
+  server: 82.152.192.43
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -215,8 +219,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 21 - xiaohe
-  server: 82.152.192.201
-  port: 1270
+  server: 82.152.192.183
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -226,19 +230,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 22 - xiaohe
-  server: 188.191.111.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 23 - xiaohe
-  server: 82.152.192.183
-  port: 11371
+  server: 82.152.192.161
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -274,7 +267,6 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 20 - xiaohe
   - 🇧🇪 比利时 (Belgium) 21 - xiaohe
   - 🇧🇪 比利时 (Belgium) 22 - xiaohe
-  - 🇧🇪 比利时 (Belgium) 23 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -302,6 +294,5 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 20 - xiaohe
   - 🇧🇪 比利时 (Belgium) 21 - xiaohe
   - 🇧🇪 比利时 (Belgium) 22 - xiaohe
-  - 🇧🇪 比利时 (Belgium) 23 - xiaohe
 rules:
 - MATCH,PROXIES
