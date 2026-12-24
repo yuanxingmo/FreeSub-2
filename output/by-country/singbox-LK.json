@@ -56,8 +56,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe",
-      "server": "95.134.118.6",
-      "server_port": 11371,
+      "server": "95.134.118.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -82,8 +82,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe",
-      "server": "95.134.118.8",
-      "server_port": 1270,
+      "server": "95.134.118.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -95,7 +95,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 07 - xiaohe",
-      "server": "95.134.118.15",
+      "server": "95.134.118.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
